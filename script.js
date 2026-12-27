@@ -1,0 +1,1 @@
+function goToSongs() { window.location.href = "songs.html"}

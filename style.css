@@ -1,0 +1,10 @@
+body { background-color: #fff6e9;font-family: Arial, sans-serif; text-align: center; margin: 0; padding: 0;}
+
+h1 {color: #8B6655; font-size: 45px; margin-top: 180px;}
+
+button {background-color: #EABCC8; color: #65483D; border: none; padding: 14px 35px; border-radius: 25px; font-size: 17px; cursor: pointer;
+opacity: 0; animation: fadeIn 1.5s ease forwards; animation-delay: 1s;}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
